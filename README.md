@@ -1,3 +1,5 @@
+<img src="assets/rsitech-founder-banner.png" alt="Rafał Sikora, founder of RSI Tech" width="100%">
+
 # Rafał Sikora
 
 Founder of [RSI Tech](https://github.com/rsitech-ai). I build local-first software, applied-AI systems, developer tools, and quantitative research infrastructure.
