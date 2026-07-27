@@ -1,4 +1,4 @@
-<img src="assets/rsitech-founder-banner.png" alt="Rafał Sikora, founder of RSI Tech" width="100%">
+<img src="assets/rsitech-banner.png" alt="RSI Tech" width="100%">
 
 # Rafał Sikora
 
